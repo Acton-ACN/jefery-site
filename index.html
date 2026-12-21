@@ -4,12 +4,74 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11110f">
-  <meta name="description" content="JEFERY — музыкальный продюсер и исполнитель. Автор проекта Grand Lion. Релизы, музыка и сотрудничество.">
+  <meta name="description" content="Официальный сайт JEFERY — музыкального продюсера и исполнителя. Слушайте Grand Lion, знакомьтесь с проектом и связывайтесь по вопросам сотрудничества.">
+  <meta name="author" content="JEFERY">
+  <link rel="canonical" href="https://jefery.ru/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="JEFERY">
   <meta property="og:title" content="JEFERY">
   <meta property="og:description" content="Музыкальный продюсер и исполнитель. Последний релиз — Grand Lion.">
   <meta property="og:image" content="https://jefery.ru/grand-lion-cover.webp">
   <meta property="og:url" content="https://jefery.ru/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JEFERY">
+  <meta name="twitter:description" content="Официальный сайт JEFERY — музыкального продюсера и исполнителя. Последний релиз — Grand Lion.">
+  <meta name="twitter:image" content="https://jefery.ru/grand-lion-cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jefery.ru/#artist",
+      "name": "JEFERY",
+      "url": "https://jefery.ru/",
+      "image": "https://jefery.ru/jefery-avatar.png",
+      "jobTitle": [
+        "Музыкальный продюсер",
+        "Исполнитель"
+      ],
+      "email": "mailto:jeferyprod@gmail.com",
+      "sameAs": [
+        "https://vk.ru/dmitryjefery",
+        "https://t.me/JEFERYprodRU",
+        "https://www.twitch.tv/jeferyprod",
+        "https://open.spotify.com/track/2sgwtVkxBtDvr3uqjhI0KZ",
+        "https://music.apple.com/us/album/grand-lion-single/1732624842",
+        "https://music.yandex.ru/album/29347002",
+        "https://vk.ru/music/album/-2000860210_19860210_87c723ba4cf8935e07"
+      ]
+    },
+    {
+      "@type": "MusicAlbum",
+      "@id": "https://jefery.ru/#grand-lion",
+      "name": "Grand Lion",
+      "image": "https://jefery.ru/grand-lion-cover.webp",
+      "url": "https://music.yandex.ru/album/29347002",
+      "albumReleaseType": "https://schema.org/SingleRelease",
+      "byArtist": {
+        "@id": "https://jefery.ru/#artist"
+      },
+      "sameAs": [
+        "https://open.spotify.com/track/2sgwtVkxBtDvr3uqjhI0KZ",
+        "https://music.apple.com/us/album/grand-lion-single/1732624842",
+        "https://vk.ru/music/album/-2000860210_19860210_87c723ba4cf8935e07"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jefery.ru/#website",
+      "url": "https://jefery.ru/",
+      "name": "JEFERY",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://jefery.ru/#artist"
+      }
+    }
+  ]
+}
+  </script>
   <title>JEFERY</title>
   <link rel="icon" href="jefery-avatar.png" type="image/png">
   <link rel="apple-touch-icon" href="jefery-avatar.png">
@@ -30,7 +92,7 @@
     .status{display:flex;align-items:center;gap:9px}
     .status:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px #f0a15b88}
     header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
-    .brand{font-size:23px;font-weight:800;letter-spacing:-.08em}
+    .brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:800;letter-spacing:-.08em}.brand img{width:34px;height:34px;object-fit:cover;border-radius:50%;border:1px solid #f0a15b80;box-shadow:0 0 18px #f0a15b25}
     .brand:hover{color:var(--accent)}
     nav{display:flex;align-items:center;gap:32px;color:#c6c1b6;font-size:12px;font-weight:700}
     nav a{transition:color .2s}nav a:hover{color:var(--accent)}
@@ -116,7 +178,7 @@
 <body>
   <div class="topline"><div class="wrap inner"><span class="mono">JEFERY / Музыка и звук</span><span class="mono status">Официальный сайт</span></div></div>
   <header class="wrap">
-    <a class="brand" href="#home" aria-label="JEFERY — главная">JEFERY</a>
+    <a class="brand" href="#home" aria-label="JEFERY — главная"><img src="jefery-avatar.png" alt="">JEFERY</a>
     <button class="menu-toggle mono" aria-expanded="false" aria-label="Открыть меню">МЕНЮ</button>
     <nav id="nav">
       <a href="#music">МУЗЫКА</a><a href="#about">ОБ АРТИСТЕ</a><a href="#photos">ФОТО</a><a href="#contact">КОНТАКТЫ</a><a href="https://donatty.com/jefery" target="_blank" rel="noopener noreferrer">ПОДДЕРЖАТЬ ↗</a>
