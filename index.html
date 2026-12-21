@@ -1,104 +1,126 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="JEFERY — независимый музыкальный проект. Музыка, релизы, продакшн и звук.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://jefery.ru/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <title>JEFERY — Official Website</title>
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"Person",
-    "name":"JEFERY",
-    "url":"https://jefery.ru/",
-    "jobTitle":["Музыкальный продюсер","Битмейкер","Звукорежиссёр"],
-    "description":"Независимый музыкальный проект JEFERY."
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090a09">
+<meta name="description" content="JEFERY — независимый битмейкер и звукорежиссёр. Музыка, проекты и контакты.">
+<title>JEFERY — Official Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090a09;--panel:#111310;--text:#f1f2eb;--muted:#92978c;--line:#292d27;--acid:#c6ff43;--max:1240px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(calc(100% - 48px),var(--max));margin:auto}
+.mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.11em;font-size:11px}
+.topline{height:34px;border-bottom:1px solid var(--line);display:flex;align-items:center;color:var(--muted)}
+.topline .inner{display:flex;justify-content:space-between;width:100%}.signal{display:flex;align-items:center;gap:9px}
+.dot{width:7px;height:7px;background:var(--acid);border-radius:50%;box-shadow:0 0 14px #c6ff4380}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand,.footer-brand{font-size:23px;font-weight:800;letter-spacing:-.08em}.brand span,.footer-brand span{color:var(--acid)}
+nav{display:flex;gap:34px;color:#b8bcb2;font-size:12px;font-weight:700}nav a{transition:color .2s}nav a:hover{color:var(--acid)}
+.nav-contact{border:1px solid #596044;padding:12px 17px;border-radius:3px;font-size:11px;font-weight:800}.nav-contact:hover{background:var(--acid);color:#090a09}
+.hero{min-height:690px;display:flex;flex-direction:column;justify-content:center;position:relative;padding:100px 0 90px}
+.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #c6ff4318;border-radius:50%;right:5%;top:16%;box-shadow:0 0 0 55px #c6ff4308,0 0 0 110px #c6ff4305;pointer-events:none}
+.hero-kicker{display:flex;align-items:center;gap:12px;color:var(--acid);margin-bottom:26px}
+h1{font-size:clamp(82px,17.4vw,228px);line-height:.77;letter-spacing:-.105em;margin:0 0 38px;font-weight:800;position:relative;z-index:1}
+h1 .outline{color:transparent;-webkit-text-stroke:1px #747a6d}
+.hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;position:relative;z-index:1}
+.intro{max-width:480px;font-size:clamp(17px,2vw,22px);line-height:1.55;color:#c5c9bf}.intro strong{color:var(--text)}
+.hero-index{color:var(--muted);text-align:right;line-height:1.9}.scroll-cue{display:flex;align-items:center;gap:12px;margin-top:65px;color:var(--muted)}
+.scroll-cue:before{content:"";height:1px;width:48px;background:var(--acid)}
+.ticker{overflow:hidden;border-block:1px solid var(--line);background:#0d0f0c}
+.ticker-track{display:flex;white-space:nowrap;gap:28px;padding:17px 0;animation:marquee 28s linear infinite;width:max-content;color:#b7bcae}
+.ticker-track span{color:var(--acid)}@keyframes marquee{to{transform:translateX(-50%)}}
+section{padding:120px 0}.section-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:50px}
+.eyebrow{color:var(--acid);margin-bottom:15px}h2{font-size:clamp(42px,7vw,82px);line-height:.98;letter-spacing:-.075em;margin:0;font-weight:700}
+.section-no{color:var(--muted)}
+.release{display:grid;grid-template-columns:1.05fr .95fr;border:1px solid var(--line);background:var(--panel);min-height:440px}
+.cover{min-height:440px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#344020 0%,#171d12 34%,#0c0e0b 72%)}
+.cover:before,.cover:after{content:"";position:absolute;border:1px solid #c6ff4370;border-radius:50%;width:70%;aspect-ratio:1;left:15%;top:12%;transform:rotate(-25deg) scaleY(.62)}
+.cover:after{width:48%;left:26%;top:24%;border-color:#e4ff9b80;transform:rotate(35deg) scaleY(.72)}
+.cover-word{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(54px,9vw,116px);font-weight:800;letter-spacing:-.1em;color:#efffce;text-shadow:0 5px 50px #c6ff4340;z-index:1}
+.cover-tag{position:absolute;left:28px;top:28px;color:var(--acid);z-index:2}
+.release-info{padding:clamp(30px,5vw,66px);display:flex;flex-direction:column;justify-content:space-between}
+.release-meta{display:flex;justify-content:space-between;color:var(--muted)}
+.release-info h3{font-size:clamp(48px,7vw,88px);letter-spacing:-.085em;line-height:.9;margin:40px 0 20px}
+.release-info p{max-width:390px;color:var(--muted);line-height:1.8;font-size:14px}
+.release-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px;margin-top:30px}
+.text-link{display:inline-flex;align-items:center;gap:13px;font-size:12px;font-weight:800}
+.arrow{display:grid;place-items:center;width:34px;height:34px;border:1px solid #596044;border-radius:50%;color:var(--acid);transition:.2s}
+.text-link:hover .arrow{background:var(--acid);color:#090a09;transform:rotate(45deg)}
+.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:9%}
+.about-label{color:var(--muted);line-height:1.8;max-width:210px}
+.about-copy{font-size:clamp(23px,3.2vw,39px);line-height:1.42;letter-spacing:-.045em;color:#c8ccc2}
+.about-copy strong{color:var(--text)}.about-note{margin-top:35px;color:var(--muted);font-size:13px;line-height:1.8;max-width:560px}
+.contact{background:var(--acid);color:#0a0c08;padding:85px 0}.contact .eyebrow{color:#303b1d}
+.contact h2{font-size:clamp(52px,10vw,128px);max-width:900px}
+.contact-row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:55px;gap:20px}
+.contact-mail{font-size:clamp(17px,2.4vw,27px);font-weight:700;border-bottom:1px solid #56652f;padding-bottom:8px}
+.contact .mono{color:#3f4a2a}
+footer{padding:28px 0;color:var(--muted);font-size:11px}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{font-size:18px;color:var(--text)}
+@media(max-width:700px){
+.wrap{width:min(calc(100% - 32px),var(--max))}header{height:70px}nav{gap:15px;font-size:10px}.nav-contact{display:none}
+.hero{min-height:590px;padding:90px 0 65px}.hero:after{width:260px;height:260px;right:-20%;top:25%}
+h1{font-size:clamp(76px,20vw,140px);margin-bottom:32px}.hero-bottom{display:block}.hero-index{display:none}
+.intro{max-width:390px}.scroll-cue{margin-top:55px}section{padding:82px 0}.section-head{margin-bottom:32px}
+.release{grid-template-columns:1fr}.cover{min-height:330px}.release-info{min-height:370px}
+.about-grid{grid-template-columns:1fr;gap:30px}.about-label{max-width:none}
+.contact{padding:70px 0}.contact-row{align-items:flex-start;flex-direction:column;margin-top:40px}.footer-row{flex-wrap:wrap}
+}
+@media(max-width:390px){nav{gap:10px}nav a{font-size:9px}.brand{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-track{animation:none}*{transition:none!important}}
+</style>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="header">
-    <a class="brand" href="#home" aria-label="JEFERY — главная">J<span>.</span></a>
-    <nav><a href="#music">МУЗЫКА</a><a href="#about">ОБО МНЕ</a><a href="#links">ССЫЛКИ</a></nav>
-    <span class="header-tag"><i></i> OFFICIAL ARTIST WEBSITE</span>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-glow"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span></span> MUSIC PRODUCER / BEATMAKER / SOUND ENGINEER</p>
-        <h1>JEFERY<span class="title-dot">.</span></h1>
-        <div class="hero-foot">
-          <p>Музыка — это язык.<br>Пусть у него будет свой характер.</p>
-          <a class="scroll" href="#music" aria-label="Перейти к музыке">↓</a>
-        </div>
-      </div>
-      <div class="hero-side"><span>INDEPENDENT</span><span>EST. IN SOUND</span><span class="vertical">JEFERY / RU</span></div>
-      <div class="hero-counter">01 <b>/</b> 03</div>
-    </section>
-
-    <section class="section intro" id="about">
-      <div class="section-label">01 / ARTIST</div>
-      <div class="intro-grid">
-        <h2>Свой звук.<br><em>Своя территория.</em></h2>
-        <div class="body-copy">
-          <p>JEFERY — независимый музыкальный проект на пересечении музыкального продакшна, битмейкинга и звукорежиссуры.</p>
-          <p>Это пространство для релизов, экспериментов и идей, которым нужен собственный голос.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section discography" id="music">
-      <div class="section-top"><div class="section-label">02 / SELECTED WORK</div><span>ДИСКОГРАФИЯ</span></div>
-      <article class="release">
-        <div class="cover">
-          <div class="cover-halo"></div>
-          <div class="cover-name">GRAND<br>LION<span>®</span></div>
-          <div class="cover-foot">JEFERY — PROJECT</div>
-        </div>
-        <div class="release-info">
-          <div class="section-label">ALBUM / PROJECT</div>
-          <h3>Grand Lion</h3>
-          <p>Музыкальный проект JEFERY. Здесь появятся обложка, описание, треклист и ссылки на площадки.</p>
-          <span class="coming">LISTENING LINKS — COMING SOON</span>
-        </div>
-        <span class="release-no">01</span>
-      </article>
-    </section>
-
-    <section class="section statement">
-      <div class="section-label">03 / PHILOSOPHY</div>
-      <h2>Не подстраиваться.<br><em>Создавать своё.</em></h2>
-    </section>
-
-    <section class="section links" id="links">
-      <div>
-        <div class="section-label">04 / CONNECT</div>
-        <h2>Остаёмся<br><em>на связи.</em></h2>
-      </div>
-      <div class="links-copy">
-        <p>Официальные страницы JEFERY и музыкальные площадки будут собраны здесь.</p>
-        <a class="mail-link" href="mailto:jeferyprod@gmail.com">BOOKING / CONTACT <span>↗</span></a>
-        <div class="social-placeholder">SOCIAL LINKS WILL BE ADDED</div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <a class="footer-brand" href="#home">JEFERY<span>®</span></a>
-    <span>OFFICIAL ARTIST WEBSITE</span>
-    <span>© <b id="year"></b> JEFERY</span>
-  </footer>
-  <script src="script.js"></script>
+<div class="topline mono"><div class="wrap inner"><span>Independent sound / since day one</span><span class="signal"><i class="dot"></i> Official website</span></div></div>
+<div class="wrap">
+<header>
+<a class="brand" href="#home" aria-label="JEFERY — главная">JEFERY<span>.</span></a>
+<nav aria-label="Основная навигация"><a href="#music">MUSIC</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+<a class="nav-contact" href="#contact">LET'S CONNECT ↗</a>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="hero-kicker mono"><span class="dot"></span> Beatmaker / Sound engineer</div>
+<h1>JEFERY<span class="outline">.</span></h1>
+<div class="hero-bottom">
+<p class="intro"><strong>Звук — это больше, чем частоты.</strong><br>Это настроение, энергия и собственный мир. Добро пожаловать.</p>
+<div class="hero-index mono">ARTIST / PRODUCER<br>EST. INDEPENDENT<br>56°58' N — 60°35' E</div>
+</div>
+<a class="scroll-cue mono" href="#music">SCROLL TO EXPLORE</a>
+</section>
+</main>
+</div>
+<div class="ticker mono" aria-hidden="true"><div class="ticker-track"><span>JEFERY</span> — MUSIC IS A LANGUAGE — <span>GRAND LION</span> — SOUND DESIGN — <span>JEFERY</span> — MUSIC IS A LANGUAGE — <span>GRAND LION</span> — SOUND DESIGN — </div></div>
+<div class="wrap">
+<section id="music">
+<div class="section-head"><div><div class="eyebrow mono">01 / Selected work</div><h2>THE SOUND<br>OF JEFERY.</h2></div><div class="section-no mono">DISCOGRAPHY / 001</div></div>
+<article class="release">
+<div class="cover" role="img" aria-label="Абстрактная обложка проекта Grand Lion"><div class="cover-tag mono">JEFERY / RELEASE</div><div class="cover-word">GL.</div></div>
+<div class="release-info">
+<div class="release-meta mono"><span>FEATURED PROJECT</span><span>01 — 01</span></div>
+<div><h3>Grand<br>Lion<span style="color:var(--acid)">.</span></h3><p>Музыкальный проект JEFERY. Отдельная вселенная, собранная из звука, ритма и атмосферы.</p></div>
+<div class="release-foot"><span class="mono" style="color:var(--muted)">SELECTED RELEASE</span><a class="text-link" href="#contact">DISCOVER MORE <span class="arrow">↗</span></a></div>
+</div>
+</article>
+</section>
+<section id="about">
+<div class="section-head"><div><div class="eyebrow mono">02 / Behind the sound</div><h2>ABOUT<br>THE ARTIST.</h2></div><div class="section-no mono">JEFERY / BIO</div></div>
+<div class="about-grid">
+<div class="about-label mono">INDEPENDENT<br>CREATIVE PROJECT<br><br>BEATS · SOUND · IDEAS</div>
+<div><div class="about-copy">Я — <strong>JEFERY</strong>. Битмейкер и звукорежиссёр. Создаю звук, экспериментирую с атмосферой и превращаю идеи в музыкальные проекты.</div><p class="about-note">Этот сайт — официальная точка входа в мой творческий мир. Здесь будут появляться новые релизы, проекты и новости.</p></div>
+</div>
+</section>
+</div>
+<section class="contact" id="contact"><div class="wrap">
+<div class="eyebrow mono">03 / Get in touch</div><h2>HAVE AN IDEA?<br>LET'S MAKE IT REAL.</h2>
+<div class="contact-row"><a class="contact-mail" href="mailto:jeferyprod@gmail.com">jeferyprod@gmail.com ↗</a><span class="mono">FOR BUSINESS / COLLABORATIONS</span></div>
+</div></section>
+<footer><div class="wrap footer-row"><a class="footer-brand" href="#home">JEFERY<span>.</span></a><span>© <span id="year"></span> JEFERY. ALL RIGHTS RESERVED.</span><a class="mono" href="#home">BACK TO TOP ↑</a></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
