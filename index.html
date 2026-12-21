@@ -10,12 +10,12 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="JEFERY">
-  <meta property="og:title" content="JEFERY">
+  <meta property="og:title" content="JEFERY — музыкальный продюсер и исполнитель">
   <meta property="og:description" content="Музыкальный продюсер и исполнитель. Последний релиз — Grand Lion.">
   <meta property="og:image" content="https://jefery.ru/grand-lion-cover.webp">
   <meta property="og:url" content="https://jefery.ru/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="JEFERY">
+  <meta name="twitter:title" content="JEFERY — музыкальный продюсер и исполнитель">
   <meta name="twitter:description" content="Официальный сайт JEFERY — музыкального продюсера и исполнителя. Последний релиз — Grand Lion.">
   <meta name="twitter:image" content="https://jefery.ru/grand-lion-cover.webp">
 <script type="application/ld+json">
@@ -41,6 +41,16 @@
         "https://music.apple.com/us/album/grand-lion-single/1732624842",
         "https://music.yandex.ru/album/29347002",
         "https://vk.ru/music/album/-2000860210_19860210_87c723ba4cf8935e07"
+      ],
+      "description": "JEFERY — музыкальный продюсер и исполнитель. Создаёт собственную музыку в направлении современного электронного хип-хопа с экспериментальными элементами.",
+      "mainEntityOfPage": {
+        "@id": "https://jefery.ru/#webpage"
+      },
+      "knowsAbout": [
+        "Музыкальное продюсирование",
+        "Создание музыки",
+        "Звукорежиссура",
+        "Электронный хип-хоп"
       ]
     },
     {
@@ -68,11 +78,31 @@
       "publisher": {
         "@id": "https://jefery.ru/#artist"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jefery.ru/#webpage",
+      "url": "https://jefery.ru/",
+      "name": "JEFERY — музыкальный продюсер и исполнитель",
+      "description": "Официальный сайт JEFERY: музыка, релиз Grand Lion, фотографии и контакты для сотрудничества.",
+      "inLanguage": "ru-RU",
+      "isPartOf": {
+        "@id": "https://jefery.ru/#website"
+      },
+      "about": {
+        "@id": "https://jefery.ru/#artist"
+      },
+      "mainEntity": {
+        "@id": "https://jefery.ru/#artist"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://jefery.ru/#grand-lion"
+      }
     }
   ]
 }
   </script>
-  <title>JEFERY</title>
+  <title>JEFERY — музыкальный продюсер и исполнитель | Официальный сайт</title>
   <link rel="icon" href="jefery-avatar.png" type="image/png">
   <link rel="apple-touch-icon" href="jefery-avatar.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -180,7 +210,7 @@
   <header class="wrap">
     <a class="brand" href="#home" aria-label="JEFERY — главная"><img src="jefery-avatar.png" alt="">JEFERY</a>
     <button class="menu-toggle mono" aria-expanded="false" aria-label="Открыть меню">МЕНЮ</button>
-    <nav id="nav">
+    <nav id="nav" aria-label="Основная навигация">
       <a href="#music">МУЗЫКА</a><a href="#about">ОБ АРТИСТЕ</a><a href="#photos">ФОТО</a><a href="#contact">КОНТАКТЫ</a><a href="https://donatty.com/jefery" target="_blank" rel="noopener noreferrer">ПОДДЕРЖАТЬ ↗</a>
       <a class="nav-cta" href="mailto:jeferyprod@gmail.com">СВЯЗАТЬСЯ ↗</a>
     </nav>
@@ -208,10 +238,10 @@
       <span>JEFERY</span> — MUSIC IS A LANGUAGE — <span>GRAND LION</span> — SOUND & FEELING —
     </div></div>
 
-    <section id="music">
+    <section id="music" aria-labelledby="music-heading">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="section-label mono">01 / Дискография</div><h2>ПОСЛЕДНИЙ<br>РЕЛИЗ</h2></div>
+          <div><div class="section-label mono">01 / Дискография</div><h2 id="music-heading">ПОСЛЕДНИЙ<br>РЕЛИЗ</h2></div>
           <div class="section-note mono">Новая глава звучания<br>JEFERY</div>
         </div>
         <article class="release reveal">
@@ -231,10 +261,10 @@
       </div>
     </section>
 
-    <section id="about">
+    <section id="about" aria-labelledby="about-heading">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="section-label mono">02 / Об артисте</div><h2>ЗА ИМЕНЕМ<br>JEFERY</h2></div>
+          <div><div class="section-label mono">02 / Об артисте</div><h2 id="about-heading">ЗА ИМЕНЕМ<br>JEFERY</h2></div>
           <div class="section-note mono">Музыка без<br>лишних границ</div>
         </div>
         <div class="about-grid reveal">
@@ -247,10 +277,10 @@
       </div>
     </section>
 
-    <section id="photos">
+    <section id="photos" aria-labelledby="photos-heading">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="section-label mono">03 / Визуальный архив</div><h2>ФОТОГРАФИИ</h2></div>
+          <div><div class="section-label mono">03 / Визуальный архив</div><h2 id="photos-heading">ФОТОГРАФИИ</h2></div>
           <div class="section-note mono">Здесь появятся<br>новые кадры артиста</div>
         </div>
         <div class="photo-grid reveal">
@@ -261,19 +291,19 @@
       </div>
     </section>
 
-    <section id="collaboration">
+    <section id="collaboration" aria-labelledby="collaboration-heading">
       <div class="wrap">
         <div class="collab reveal">
-          <div><div class="section-label mono">Открыт к новым идеям</div><h2>СОТРУДНИЧЕСТВО</h2><p>Открыт к музыкальным проектам, совместным работам и интересным предложениям. Если у тебя есть идея — напиши мне.</p></div>
+          <div><div class="section-label mono">Открыт к новым идеям</div><h2 id="collaboration-heading">СОТРУДНИЧЕСТВО</h2><p>Открыт к музыкальным проектам, совместным работам и интересным предложениям. Если у тебя есть идея — напиши мне.</p></div>
           <a class="button primary" href="mailto:jeferyprod@gmail.com?subject=Сотрудничество%20с%20JEFERY">ОБСУДИТЬ ПРОЕКТ ↗</a>
         </div>
       </div>
     </section>
 
-    <section id="contact">
+    <section id="contact" aria-labelledby="contact-heading">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="section-label mono">04 / Контакты</div><h2>НА СВЯЗИ</h2></div>
+          <div><div class="section-label mono">04 / Контакты</div><h2 id="contact-heading">НА СВЯЗИ</h2></div>
           <div class="section-note mono">Для предложений<br>и сотрудничества</div>
         </div>
         <div class="contact-grid reveal">
