@@ -1,256 +1,59 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11110f">
-  <meta name="description" content="Официальный сайт JEFERY — музыкального продюсера и исполнителя. Слушайте Grand Lion, знакомьтесь с релизами и находите ссылки на музыкальные площадки.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="JEFERY">
-  <meta property="og:description" content="Музыкальный продюсер и исполнитель. Последний релиз — Grand Lion.">
-  <meta property="og:image" content="https://jefery.ru/GrandLionLOGO.webp">
-  <meta property="og:url" content="https://jefery.ru/">
-  <title>JEFERY</title>
-  <link rel="icon" href="jefery-avatar.png" type="image/png">
-  <link rel="apple-touch-icon" href="jefery-avatar.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#11110f;--surface:#191916;--surface2:#20201c;--text:#f2f0e9;--muted:#a19d91;--line:#34332d;--accent:#f0a15b;--max:1180px}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:90px}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
-    a{color:inherit;text-decoration:none}
-    button{font:inherit}
-    .wrap{width:min(calc(100% - 48px),var(--max));margin:auto}
-    .mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.13em;font-size:10px}
-    .topline{height:38px;border-bottom:1px solid var(--line);display:flex;align-items:center;color:var(--muted)}
-    .topline .inner{display:flex;justify-content:space-between;align-items:center;width:100%;gap:16px}
-    .status{display:flex;align-items:center;gap:9px}
-    .status:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px #f0a15b88}
-    header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
-    .brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:800;letter-spacing:-.08em}.brand img{width:34px;height:34px;object-fit:cover;border-radius:50%;border:1px solid #f0a15b80;box-shadow:0 0 18px #f0a15b25}
-    .brand:hover{color:var(--accent)}
-    nav{display:flex;align-items:center;gap:32px;color:#c6c1b6;font-size:12px;font-weight:700}
-    nav a{transition:color .2s}nav a:hover{color:var(--accent)}
-    .nav-cta{border:1px solid #625344;padding:12px 17px;border-radius:2px}
-    .menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:9px 12px}
-    .hero{min-height:660px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px;padding:88px 0 100px;position:relative}
-    .eyebrow{color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:26px}
-    .eyebrow:before{content:"";width:24px;height:1px;background:var(--accent)}
-    h1{font-size:clamp(76px,13vw,176px);line-height:.82;letter-spacing:-.105em;margin:0 0 34px;font-weight:800}
-    .hero-copy{max-width:470px;color:#c7c2b8;font-size:clamp(17px,2vw,21px);line-height:1.65}
-    .hero-copy strong{color:var(--text);font-weight:700}
-    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-    .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 19px;border:1px solid var(--line);font-size:11px;font-weight:800;letter-spacing:.04em;transition:.2s}
-    .button.primary{background:var(--accent);border-color:var(--accent);color:#17120e}
-    .button:hover{transform:translateY(-2px);border-color:var(--accent)}
-    .hero-art{position:relative;max-width:490px;width:100%;justify-self:end}
-    .hero-art:before{content:"";position:absolute;inset:-18px;border:1px solid #f0a15b30;border-radius:50%;transform:rotate(-12deg)}
-    .hero-art img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;position:relative;filter:saturate(.88);box-shadow:0 25px 100px #0009}
-    .art-caption{display:flex;justify-content:space-between;color:var(--muted);margin-top:24px}
-    .ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;color:var(--muted);white-space:nowrap}
-    .ticker-track{display:flex;gap:28px;width:max-content;animation:marquee 32s linear infinite}
-    .ticker span{color:var(--accent)}
-    @keyframes marquee{to{transform:translateX(-50%)}}
-    section{padding:112px 0}
-    .section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:42px}
-    .section-label{color:var(--accent);margin-bottom:18px}
-    h2{font-size:clamp(38px,6vw,72px);line-height:.98;letter-spacing:-.075em;margin:0;font-weight:700}
-    .section-note{max-width:260px;color:var(--muted);font-size:12px;line-height:1.8;text-align:right}
-    .release{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center;border:1px solid var(--line);padding:22px;background:var(--surface)}
-    .release-art{position:relative;overflow:hidden;background:#272019}
-    .release-art img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transition:transform .7s}
-    .release:hover .release-art img{transform:scale(1.025)}
-    .release-content{padding:22px 24px 22px 0}
-    .release-badge{display:inline-flex;padding:8px 11px;background:#f0a15b18;color:var(--accent);margin-bottom:25px}
-    h3{font-size:clamp(42px,6vw,76px);line-height:.9;letter-spacing:-.08em;margin:0 0 20px}
-    .release-description{color:#c3beb3;line-height:1.8;font-size:14px;max-width:420px}
-    .platforms{display:flex;gap:9px;flex-wrap:wrap;margin-top:30px}
-    .platforms a{border:1px solid var(--line);padding:12px 14px;font-size:11px;font-weight:700;transition:.2s}
-    .platforms a:hover{background:var(--accent);border-color:var(--accent);color:#17120e}
-    .about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}
-    .about-big{font-size:clamp(24px,3.2vw,39px);line-height:1.35;letter-spacing:-.04em;max-width:720px}
-    .about-big strong{color:var(--accent)}
-    .about-small{color:var(--muted);font-size:13px;line-height:1.9;max-width:620px;margin-top:22px}
-    .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    .photo-placeholder{min-height:250px;aspect-ratio:4/5;border:1px solid var(--line);background:linear-gradient(145deg,#24231e,#151512);display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:var(--muted);position:relative;overflow:hidden}
-    .photo-placeholder:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #f0a15b26;border-radius:50%;right:-65px;bottom:-60px;box-shadow:0 0 0 28px #f0a15b08,0 0 0 56px #f0a15b05}
-    .photo-placeholder b{font-size:clamp(20px,3vw,34px);color:#ded9ce;letter-spacing:-.06em;max-width:190px;line-height:1.05}
-    .photo-placeholder .mono{position:relative;z-index:1}
-    .collab{border:1px solid var(--line);background:var(--surface);padding:clamp(28px,6vw,64px);display:flex;align-items:center;justify-content:space-between;gap:30px}
-    .collab p{color:var(--muted);font-size:14px;line-height:1.8;max-width:480px;margin:18px 0 0}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
-    .email-link{display:inline-block;font-size:clamp(20px,3vw,34px);letter-spacing:-.05em;border-bottom:1px solid var(--accent);padding-bottom:8px;margin-top:12px}
-    .socials{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
-    .socials a{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:17px 0;color:#d4cfc4;font-size:13px;transition:color .2s}
-    .socials a:hover{color:var(--accent)}
-    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted)}
-    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}
-    .footer-brand{color:var(--text);font-size:20px;font-weight:800;letter-spacing:-.08em}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
-    .reveal.visible{opacity:1;transform:none}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-track{animation:none}.reveal{opacity:1;transform:none;transition:none}}
-    @media(max-width:760px){
-      .wrap{width:min(calc(100% - 34px),var(--max))}
-      header{height:70px}.menu-toggle{display:block}
-      nav{display:none;position:absolute;z-index:10;top:108px;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);padding:22px 24px;flex-direction:column;align-items:flex-start;gap:22px}
-      nav.open{display:flex}
-      .hero{grid-template-columns:1fr;gap:45px;padding:72px 0 76px;min-height:auto}
-      .hero-art{width:min(78%,390px);justify-self:center}
-      h1{font-size:clamp(76px,19vw,140px)}
-      section{padding:78px 0}
-      .section-head{display:block}.section-note{text-align:left;margin-top:18px}
-      .release{grid-template-columns:1fr;gap:20px;padding:13px}
-      .release-content{padding:15px 10px 20px}
-      .about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
-      .photo-grid{grid-template-columns:1fr 1fr}
-      .photo-placeholder{min-height:200px}
-      .collab{display:block}.collab .button{margin-top:25px}
-      .footer-row{flex-wrap:wrap}
-    }
-    @media(max-width:430px){.photo-grid{grid-template-columns:1fr}.photo-placeholder{aspect-ratio:16/9;min-height:190px}.socials{grid-template-columns:1fr}.hero-actions .button{flex:1}}
-  </style>
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-      (function(m,e,t,r,i,k,a){
-          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-          m[i].l=1*new Date();
-          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115244734', 'ym');
-
-      ym(115244734, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/115244734" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#11110f">
+<meta name="description" content="Официальный сайт JEFERY — музыкального продюсера и исполнителя. Слушайте Grand Lion, знакомьтесь с релизами и биографией артиста.">
+<meta property="og:type" content="website"><meta property="og:title" content="JEFERY"><meta property="og:description" content="Музыкальный продюсер и исполнитель. Последний релиз — Grand Lion."><meta property="og:image" content="https://jefery.ru/GrandLionLOGO.webp"><meta property="og:url" content="https://jefery.ru/">
+<title>JEFERY</title><link rel="icon" href="jefery-avatar.png" type="image/png"><link rel="apple-touch-icon" href="jefery-avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#11110f;--surface:#191916;--surface2:#20201c;--text:#f2f0e9;--muted:#a19d91;--line:#34332d;--accent:#f0a15b;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(calc(100% - 48px),var(--max));margin:auto}.mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.13em;font-size:10px}
+.topline{height:38px;border-bottom:1px solid var(--line);display:flex;align-items:center;color:var(--muted)}.topline .inner{display:flex;justify-content:space-between;align-items:center;width:100%;gap:16px}
+header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:800;letter-spacing:-.08em}.brand img{width:34px;height:34px;object-fit:cover;border-radius:50%;border:1px solid #f0a15b80;box-shadow:0 0 18px #f0a15b25}.brand:hover,nav a:hover{color:var(--accent)}
+nav{display:flex;align-items:center;gap:25px;color:#c6c1b6;font-size:11px;font-weight:700}nav a{transition:color .2s}.nav-cta{border:1px solid #625344;padding:12px 17px;border-radius:2px}.menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:9px 12px}
+.hero{min-height:660px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px;padding:88px 0 100px}.eyebrow{color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:26px}.eyebrow:before{content:"";width:24px;height:1px;background:var(--accent)}h1{font-size:clamp(76px,13vw,176px);line-height:.82;letter-spacing:-.105em;margin:0 0 34px;font-weight:800}.hero-copy{max-width:470px;color:#c7c2b8;font-size:clamp(17px,2vw,21px);line-height:1.65}.hero-copy strong{color:var(--text)}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 19px;border:1px solid var(--line);font-size:11px;font-weight:800;letter-spacing:.04em;transition:.2s}.button.primary{background:var(--accent);border-color:var(--accent);color:#17120e}.button:hover{transform:translateY(-2px);border-color:var(--accent)}
+.hero-art{position:relative;max-width:490px;width:100%;justify-self:end}.hero-art:before{content:"";position:absolute;inset:-18px;border:1px solid #f0a15b30;border-radius:50%;transform:rotate(-12deg)}.hero-art img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;position:relative;filter:saturate(.88);box-shadow:0 25px 100px #0009}.art-caption{display:flex;justify-content:space-between;color:var(--muted);margin-top:24px}
+.ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;color:var(--muted);white-space:nowrap}.ticker-track{display:flex;gap:28px;width:max-content;animation:marquee 32s linear infinite}.ticker span{color:var(--accent)}@keyframes marquee{to{transform:translateX(-50%)}}
+section{padding:112px 0}.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:42px}.section-label{color:var(--accent);margin-bottom:18px}h2{font-size:clamp(38px,6vw,72px);line-height:.98;letter-spacing:-.075em;margin:0;font-weight:700}.section-note{max-width:260px;color:var(--muted);font-size:12px;line-height:1.8;text-align:right}
+.release{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center;border:1px solid var(--line);padding:22px;background:var(--surface)}.release-art{position:relative;overflow:hidden;background:#272019}.release-art img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transition:transform .7s}.release:hover .release-art img{transform:scale(1.025)}.release-content{padding:22px 24px 22px 0}.release-badge{display:inline-flex;padding:8px 11px;background:#f0a15b18;color:var(--accent);margin-bottom:25px}h3{font-size:clamp(42px,6vw,76px);line-height:.9;letter-spacing:-.08em;margin:0 0 20px}.release-description{color:#c3beb3;line-height:1.8;font-size:14px;max-width:420px}.platforms{display:flex;gap:9px;flex-wrap:wrap;margin-top:30px}.platforms a{border:1px solid var(--line);padding:12px 14px;font-size:11px;font-weight:700;transition:.2s}.platforms a:hover{background:var(--accent);border-color:var(--accent);color:#17120e}
+.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}.about-big{font-size:clamp(24px,3.2vw,39px);line-height:1.35;letter-spacing:-.04em;max-width:720px}.about-big strong{color:var(--accent)}.about-small{color:var(--muted);font-size:13px;line-height:1.9;max-width:620px;margin-top:22px}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo-placeholder{min-height:250px;aspect-ratio:4/5;border:1px solid var(--line);background:linear-gradient(145deg,#24231e,#151512);display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:var(--muted);position:relative;overflow:hidden}.photo-placeholder:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #f0a15b26;border-radius:50%;right:-65px;bottom:-60px;box-shadow:0 0 0 28px #f0a15b08,0 0 0 56px #f0a15b05}.photo-placeholder b{font-size:clamp(20px,3vw,34px);color:#ded9ce;letter-spacing:-.06em;max-width:190px;line-height:1.05}.photo-placeholder .mono{position:relative;z-index:1}
+.collab{border:1px solid var(--line);background:var(--surface);padding:clamp(28px,6vw,64px);display:flex;align-items:center;justify-content:space-between;gap:30px}.collab p{color:var(--muted);font-size:14px;line-height:1.8;max-width:480px;margin:18px 0 0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.email-link{display:inline-block;font-size:clamp(20px,3vw,34px);letter-spacing:-.05em;border-bottom:1px solid var(--accent);padding-bottom:8px;margin-top:12px}.socials{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.socials a{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:17px 0;color:#d4cfc4;font-size:13px;transition:color .2s}.socials a:hover{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted)}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{color:var(--text);font-size:20px;font-weight:800;letter-spacing:-.08em}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-track{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:760px){.wrap{width:min(calc(100% - 34px),var(--max))}header{height:70px}.menu-toggle{display:block}nav{display:none;position:absolute;z-index:10;top:108px;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);padding:22px 24px;flex-direction:column;align-items:flex-start;gap:22px}nav.open{display:flex}.hero{grid-template-columns:1fr;gap:45px;padding:72px 0 76px;min-height:auto}.hero-art{width:min(78%,390px);justify-self:center}h1{font-size:clamp(76px,19vw,140px)}section{padding:78px 0}.section-head{display:block}.section-note{text-align:left;margin-top:18px}.release{grid-template-columns:1fr;gap:20px;padding:13px}.release-content{padding:15px 10px 20px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.photo-grid{grid-template-columns:1fr 1fr}.photo-placeholder{min-height:200px}.collab{display:block}.collab .button{margin-top:25px}.footer-row{flex-wrap:wrap}}
+@media(max-width:430px){.photo-grid{grid-template-columns:1fr}.photo-placeholder{aspect-ratio:16/9;min-height:190px}.socials{grid-template-columns:1fr}.hero-actions .button{flex:1}}
+</style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=115244734','ym');
+ym(115244734,'init',{ssr:true,webvisor:true,clickmap:true,ecommerce:"dataLayer",referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+</script><noscript><div><img src="https://mc.yandex.ru/watch/115244734" style="position:absolute;left:-9999px" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
-  <div class="topline"><div class="wrap inner"><span class="mono">JEFERY / Музыка и звук</span></div></div>
-  <header class="wrap">
-    <a class="brand" href="#home" aria-label="JEFERY — главная"><img src="jefery-avatar.png" alt="">JEFERY</a>
-    <button class="menu-toggle mono" aria-expanded="false" aria-label="Открыть меню">МЕНЮ</button>
-    <nav id="nav">
-      <a href="#music">МУЗЫКА</a><a href="#about">ОБ АРТИСТЕ</a><a href="#photos">ФОТО</a><a href="#contact">КОНТАКТЫ</a><a href="https://donatty.com/jefery" target="_blank" rel="noopener noreferrer">ПОДДЕРЖАТЬ ↗</a>
-      <a class="nav-cta" href="mailto:jeferyprod@gmail.com">СВЯЗАТЬСЯ ↗</a>
-    </nav>
-  </header>
-
-  <main id="home">
-    <div class="wrap hero">
-      <div class="hero-text reveal">
-        <div class="eyebrow mono">Музыкальный продюсер / Исполнитель</div>
-        <h1>JEFERY</h1>
-        <p class="hero-copy"><strong>Музыка — мой способ создавать собственные миры.</strong><br>Звук, настроение и энергия, собранные в единое целое.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#music">СЛУШАТЬ GRAND LION ↗</a>
-          <a class="button" href="#about">ОБ АРТИСТЕ</a>
-        </div>
-      </div>
-      <div class="hero-art reveal">
-        <img src="grand-lion-cover.webp" alt="Обложка Grand Lion — рычащий лев в огненном облаке" fetchpriority="high">
-        <div class="art-caption mono"><span>GRAND LION</span><span>ПОСЛЕДНИЙ РЕЛИЗ / 001</span></div>
-      </div>
-    </div>
-
-    <div class="ticker mono" aria-hidden="true"><div class="ticker-track">
-      <span>JEFERY</span> — MUSIC IS A LANGUAGE — <span>GRAND LION</span> — SOUND & FEELING —
-      <span>JEFERY</span> — MUSIC IS A LANGUAGE — <span>GRAND LION</span> — SOUND & FEELING —
-    </div></div>
-
-    <section id="music">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="section-label mono">01 / Дискография</div><h2>ПОСЛЕДНИЙ<br>РЕЛИЗ</h2></div>
-          <div class="section-note mono">Новая глава звучания<br>JEFERY</div>
-        </div>
-        <article class="release reveal">
-          <div class="release-art"><img src="GrandLionLOGO.webp" alt="Официальная обложка релиза Grand Lion — JEFERY" loading="lazy"></div>
-          <div class="release-content">
-            <div class="release-badge mono">Последний релиз</div>
-            <h3>Grand<br>Lion</h3>
-            <p class="release-description">Grand Lion — музыкальный релиз JEFERY. Слушайте на удобной платформе.</p>
-            <div class="platforms">
-              <a href="https://music.yandex.ru/album/29347002" target="_blank" rel="noopener noreferrer">Яндекс Музыка ↗</a>
-              <a href="https://open.spotify.com/track/2sgwtVkxBtDvr3uqjhI0KZ?si=cba06e08054042ef" target="_blank" rel="noopener noreferrer">Spotify ↗</a>
-              <a href="https://music.apple.com/us/album/grand-lion-single/1732624842" target="_blank" rel="noopener noreferrer">Apple Music ↗</a>
-              <a href="https://vk.ru/music/album/-2000860210_19860210_87c723ba4cf8935e07" target="_blank" rel="noopener noreferrer">VK Музыка ↗</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="section-label mono">02 / Об артисте</div><h2>ЗА ИМЕНЕМ<br>JEFERY</h2></div>
-          <div class="section-note mono">Музыка без<br>лишних границ</div>
-        </div>
-        <div class="about-grid reveal">
-          <div class="mono section-label">Продюсер / Исполнитель</div>
-          <div>
-            <div class="about-big">Я — <strong>JEFERY</strong>, музыкальный продюсер и исполнитель. Работаю со звуком, создаю собственную музыку и превращаю идеи в законченные проекты. Моё направление — современный электронный хип-хоп с экспериментальными элементами.</div>
-            <p class="about-small">Для меня важны не рамки жанра, а атмосфера, характер и эмоция, которые остаются после прослушивания. Этот сайт — моя музыкальная точка присутствия: здесь собраны релизы, фотографии и способы связаться со мной.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="photos">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="section-label mono">03 / Визуальный архив</div><h2>ФОТОГРАФИИ</h2></div>
-          <div class="section-note mono">Здесь появятся<br>новые кадры артиста</div>
-        </div>
-        <div class="photo-grid reveal">
-          <div class="photo-placeholder"><span class="mono">01 / PORTRAIT</span><b>Портрет артиста</b><span class="mono">СКОРО</span></div>
-          <div class="photo-placeholder"><span class="mono">02 / STUDIO</span><b>За работой в студии</b><span class="mono">СКОРО</span></div>
-          <div class="photo-placeholder"><span class="mono">03 / MOMENTS</span><b>Моменты и закулисье</b><span class="mono">СКОРО</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="collaboration">
-      <div class="wrap">
-        <div class="collab reveal">
-          <div><div class="section-label mono">Открыт к новым идеям</div><h2>СОТРУДНИЧЕСТВО</h2><p>Открыт к музыкальным проектам, совместным работам и интересным предложениям. Если у тебя есть идея — напиши мне.</p></div>
-          <a class="button primary" href="mailto:jeferyprod@gmail.com?subject=Сотрудничество%20с%20JEFERY">ОБСУДИТЬ ПРОЕКТ ↗</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="section-label mono">04 / Контакты</div><h2>НА СВЯЗИ</h2></div>
-          <div class="section-note mono">Для предложений<br>и сотрудничества</div>
-        </div>
-        <div class="contact-grid reveal">
-          <div><div class="mono section-label">Почта для связи</div><a class="email-link" href="mailto:jeferyprod@gmail.com">jeferyprod@gmail.com ↗</a></div>
-          <div class="socials">
-            <a href="https://vk.ru/dmitryjefery" target="_blank" rel="noopener noreferrer">ВКонтакте <span>↗</span></a>
-            <a href="https://t.me/JEFERYprodRU" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a>
-            <a href="https://www.twitch.tv/jeferyprod" target="_blank" rel="noopener noreferrer">Twitch <span>↗</span></a>
-            <a href="https://steamcommunity.com/id/asenvi" target="_blank" rel="noopener noreferrer">Steam <span>↗</span></a>
-            <a href="https://donatty.com/jefery" target="_blank" rel="noopener noreferrer">Поддержать JEFERY <span>↗</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer><div class="wrap footer-row"><a class="footer-brand" href="#home">JEFERY</a><span class="mono">© <span id="year"></span> JEFERY / ВСЕ ПРАВА ЗАЩИЩЕНЫ</span><a class="mono" href="#home">НАВЕРХ ↑</a></div></footer>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector("#nav");
-    toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));});
-    nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");}));
-    if("IntersectionObserver" in window){
-      const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});
-      document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-    }else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));}
-  </script>
-</body>
-</html>
+<div class="topline"><div class="wrap inner"><span class="mono">JEFERY / Музыка и звук</span></div></div>
+<header class="wrap">
+<a class="brand" href="#home" aria-label="JEFERY — главная"><img src="jefery-avatar.png" alt="">JEFERY</a>
+<button class="menu-toggle mono" aria-expanded="false" aria-label="Открыть меню">МЕНЮ</button>
+<nav id="nav">
+<a href="#music">МУЗЫКА</a><a href="#about">ОБ АРТИСТЕ</a><a href="biography.html">БИОГРАФИЯ</a><a href="#photos">ФОТО</a><a href="#contact">КОНТАКТЫ</a><a href="https://donatty.com/jefery" target="_blank" rel="noopener noreferrer">ПОДДЕРЖАТЬ ↗</a><a class="nav-cta" href="mailto:jeferyprod@gmail.com">СВЯЗАТЬСЯ ↗</a>
+</nav></header>
+<main id="home">
+<div class="wrap hero"><div class="hero-text reveal"><div class="eyebrow mono">Музыкальный продюсер / Исполнитель</div><h1>JEFERY</h1><p class="hero-copy"><strong>Музыка — мой способ создавать собственные миры.</strong><br>Звук, настроение и энергия, собранные в единое целое.</p><div class="hero-actions"><a class="button primary" href="#music">СЛУШАТЬ GRAND LION ↗</a><a class="button" href="#about">ОБ АРТИСТЕ</a><a class="button" href="biography.html">БИОГРАФИЯ ↗</a></div></div>
+<div class="hero-art reveal"><img src="grand-lion-cover.webp" alt="Обложка Grand Lion — рычащий лев в огненном облаке" fetchpriority="high"><div class="art-caption mono"><span>GRAND LION</span><span>ПОСЛЕДНИЙ РЕЛИЗ / 001</span></div></div></div>
+<div class="ticker mono" aria-hidden="true"><div class="ticker-track"><span>JEFERY</span> — MUSIC IS A LANGUAGE — <span>GRAND LION</span> — SOUND & FEELING — <span>JEFERY</span> — MUSIC IS A LANGUAGE — <span>GRAND LION</span> — SOUND & FEELING —</div></div>
+<section id="music"><div class="wrap"><div class="section-head reveal"><div><div class="section-label mono">01 / Дискография</div><h2>ПОСЛЕДНИЙ<br>РЕЛИЗ</h2></div><div class="section-note mono">Новая глава звучания<br>JEFERY</div></div>
+<article class="release reveal"><div class="release-art"><img src="GrandLionLOGO.webp" alt="Официальная обложка релиза Grand Lion — JEFERY" loading="lazy"></div><div class="release-content"><div class="release-badge mono">Последний релиз</div><h3>Grand<br>Lion</h3><p class="release-description">Grand Lion — музыкальный релиз JEFERY. Слушайте на удобной платформе.</p><div class="platforms"><a href="https://music.yandex.ru/album/29347002" target="_blank" rel="noopener noreferrer">Яндекс Музыка ↗</a><a href="https://open.spotify.com/track/2sgwtVkxBtDvr3uqjhI0KZ?si=cba06e08054042ef" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a href="https://music.apple.com/us/album/grand-lion-single/1732624842" target="_blank" rel="noopener noreferrer">Apple Music ↗</a><a href="https://vk.ru/music/album/-2000860210_19860210_87c723ba4cf8935e07" target="_blank" rel="noopener noreferrer">VK Музыка ↗</a></div></div></article></div></section>
+<section id="about"><div class="wrap"><div class="section-head reveal"><div><div class="section-label mono">02 / Об артисте</div><h2>ЗА ИМЕНЕМ<br>JEFERY</h2></div><div class="section-note mono">Музыка без<br>лишних границ</div></div><div class="about-grid reveal"><div class="mono section-label">Продюсер / Исполнитель</div><div><div class="about-big">Я — <strong>JEFERY</strong>, музыкальный продюсер и исполнитель. Работаю со звуком, создаю собственную музыку и превращаю идеи в законченные проекты. Моё направление — современный электронный хип-хоп с экспериментальными элементами.</div><p class="about-small">Для меня важны не рамки жанра, а атмосфера, характер и эмоция, которые остаются после прослушивания. Этот сайт — моя музыкальная точка присутствия: здесь собраны релизы, фотографии и способы связаться со мной.</p><p class="about-small"><a href="biography.html" style="color:var(--accent);font-weight:700">Читать полную биографию JEFERY ↗</a></p></div></div></div></section>
+<section id="photos"><div class="wrap"><div class="section-head reveal"><div><div class="section-label mono">03 / Визуальный архив</div><h2>ФОТОГРАФИИ</h2></div><div class="section-note mono">Здесь появятся<br>новые кадры артиста</div></div><div class="photo-grid reveal"><div class="photo-placeholder"><span class="mono">01 / PORTRAIT</span><b>Портрет артиста</b><span class="mono">СКОРО</span></div><div class="photo-placeholder"><span class="mono">02 / STUDIO</span><b>За работой в студии</b><span class="mono">СКОРО</span></div><div class="photo-placeholder"><span class="mono">03 / MOMENTS</span><b>Моменты и закулисье</b><span class="mono">СКОРО</span></div></div></div></section>
+<section id="collaboration"><div class="wrap"><div class="collab reveal"><div><div class="section-label mono">Открыт к новым идеям</div><h2>СОТРУДНИЧЕСТВО</h2><p>Открыт к музыкальным проектам, совместным работам и интересным предложениям. Если у тебя есть идея — напиши мне.</p></div><a class="button primary" href="mailto:jeferyprod@gmail.com?subject=Сотрудничество%20с%20JEFERY">ОБСУДИТЬ ПРОЕКТ ↗</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head reveal"><div><div class="section-label mono">04 / Контакты</div><h2>НА СВЯЗИ</h2></div><div class="section-note mono">Для предложений<br>и сотрудничества</div></div><div class="contact-grid reveal"><div><div class="mono section-label">Почта для связи</div><a class="email-link" href="mailto:jeferyprod@gmail.com">jeferyprod@gmail.com ↗</a></div><div class="socials"><a href="https://vk.ru/dmitryjefery" target="_blank" rel="noopener noreferrer">ВКонтакте <span>↗</span></a><a href="https://t.me/JEFERYprodRU" target="_blank" rel="noopener noreferrer">Telegram <span>↗</span></a><a href="https://www.twitch.tv/jeferyprod" target="_blank" rel="noopener noreferrer">Twitch <span>↗</span></a><a href="https://steamcommunity.com/id/asenvi" target="_blank" rel="noopener noreferrer">Steam <span>↗</span></a><a href="https://donatty.com/jefery" target="_blank" rel="noopener noreferrer">Поддержать JEFERY <span>↗</span></a></div></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><a class="footer-brand" href="#home">JEFERY</a><span class="mono">© <span id="year"></span> JEFERY / ВСЕ ПРАВА ЗАЩИЩЕНЫ</span><a class="mono" href="#home">НАВЕРХ ↑</a></div></footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();const toggle=document.querySelector(".menu-toggle"),nav=document.querySelector("#nav");toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");}));if("IntersectionObserver"in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));}else{document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));}
+</script>
+</body></html>
